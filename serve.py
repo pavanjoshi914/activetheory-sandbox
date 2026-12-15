@@ -35,4 +35,6 @@ class H(http.server.SimpleHTTPRequestHandler):
 http.server.ThreadingHTTPServer.allow_reuse_address=True
 http.server.ThreadingHTTPServer.request_queue_size=256
 http.server.ThreadingHTTPServer.daemon_threads=True
-http.server.ThreadingHTTPServer(("127.0.0.1",int(sys.argv[1]) if len(sys.argv)>1 else 8770),H).serve_forever()
+port = int(sys.argv[1]) if len(sys.argv) > 1 else 8770
+print(f"Serving WebGL sandbox at http://127.0.0.1:{port}/  (Ctrl+C to stop)")
+http.server.ThreadingHTTPServer(("127.0.0.1", port), H).serve_forever()
