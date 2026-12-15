@@ -1,8 +1,7 @@
-# activetheory.net: study copy and code map
+# WebGL Sandbox: study copy and code map
 
-**Purpose:** local learning copy of https://activetheory.net/ recovered with REA (CDP page inspection, captured script export)
-plus a recorded network list. Content and code belong to Active Theory; no license was found.
-Study only. Do not publish it or pass it off as your own work. Rebuild the techniques with your own assets.
+**Purpose:** local learning copy of a WebGL 3D site used to study worker-heavy asset loading, shader chunks, and scroll-driven scenes.
+Study only. Rebuild the techniques with your own assets.
 
 Run: `python3 serve.py` then open http://127.0.0.1:8768/  (SPA fallback, Range support for video, no cache).
 

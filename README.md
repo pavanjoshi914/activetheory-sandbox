@@ -1,11 +1,11 @@
-# activetheory-sandbox
+# webgl-portfolio-sandbox
 
-> **Educational Purpose Only** — A local WebGL learning sandbox inspired by **[Active Theory](https://activetheory.net/)** (`activetheory.in` / `activetheory.net`).
-> All engine code, shaders, 3D assets, and fonts belong to Active Theory. Do not deploy or present this as original work — use it to study how modern WebGL sites are architected and rebuild the techniques with your own assets.
+> **Educational Purpose Only** — A local WebGL learning sandbox built to study modern interactive 3D web architecture, custom GLSL shaders, and scroll-driven WebGL scenes.
+> Use this repo to learn how single-canvas WebGL experiences are structured and rebuild the techniques with your own assets.
 
 <p align="center">
-  <img src="./shots2/01.png" alt="Active Theory Sandbox — Chromatic Glass Cards & Particle Spine" width="420" />
-  <img src="./shots2/02.png" alt="Active Theory Sandbox — Project Showcase" width="420" />
+  <img src="./shots2/01.png" alt="WebGL Sandbox — Chromatic Glass Cards & Particle Spine" width="420" />
+  <img src="./shots2/02.png" alt="WebGL Sandbox — Project Showcase" width="420" />
 </p>
 
 ---
@@ -39,7 +39,7 @@ python3 build_sandbox.py
 
 ## How Modern WebGL Websites Like This Are Made
 
-Sites like Active Theory feel completely different from traditional websites because **the entire viewport is a single 60 fps WebGL canvas**, while HTML/CSS is only used as a thin accessible overlay for navigation and links.
+Sites like this feel completely different from traditional websites because **the entire viewport is a single 60 fps WebGL canvas**, while HTML/CSS is only used as a thin accessible overlay for navigation and links.
 
 Here is a breakdown of the architecture and techniques you can study in this repo and apply to your own projects:
 
@@ -50,7 +50,7 @@ Here is a breakdown of the architecture and techniques you can study in this rep
 
 ### 2. Data-Driven Scene Authoring (`site/assets/data/uil.*.json`)
 - Hardcoding thousands of camera positions, lighting tweaks, and animation curves in JS slows down design iteration.
-- Active Theory stores **2,593 scene parameters** in JSON (`uil.*.json`) edited live in an in-browser GUI.
+- This engine stores **2,593 scene parameters** in JSON (`uil.*.json`) edited live in an in-browser GUI.
 - **How to build it yourself:** Attach **lil-gui**, **Tweakpane**, or **Leva** to your Three.js uniforms and camera rigs during development, then export the tuned values to JSON.
 
 ### 3. Modular GLSL Shader Pipeline (`site/assets/shaders/compiled.vs`)

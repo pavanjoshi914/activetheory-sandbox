@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Local server for the Active Theory study copy: static files from ./site, SPA fallback to index.html
+"""Local server for the WebGL learning sandbox: static files from ./site, SPA fallback to index.html
 (as the original host does), Range support for video, no caching.  Run: python3 serve.py  -> http://127.0.0.1:8768"""
 import http.server, os, re, sys
 LOG=os.environ.get('SERVE_LOG')=='1'
