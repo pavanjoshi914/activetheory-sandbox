@@ -35,6 +35,11 @@ To customize the sandbox content in `build_sandbox.py` (requires `ffmpeg` and `P
 python3 build_sandbox.py
 ```
 
+### Troubleshooting
+- **Port already in use:** Pass a different port number: `python3 serve.py 8080`
+- **Black screen or slow FPS:** Ensure hardware acceleration / WebGL 2 is enabled in your browser settings.
+- **Stale assets after editing:** Hard-refresh (`Cmd+Shift+R` / `Ctrl+Shift+R`) in your browser.
+
 ---
 
 ## How Modern WebGL Websites Like This Are Made
