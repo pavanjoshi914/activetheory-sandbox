@@ -104,11 +104,12 @@ If you want to build an original site with this level of craft without a proprie
 ├── build_sandbox.py            # Generates local CMS JSON + title-card preview videos
 ├── STUDY.md                    # Detailed reverse-engineering notes & class map
 ├── NOTICE-LEARNING-SANDBOX.md  # Educational sandbox notice
+├── source/                     # Separated, readable study modules (JS, shaders, etc.)
 └── site/
     ├── index.html              # Shell + VIDEO_PREVIEWS map
     ├── cms/                    # Local JSON data (projects.json, contact.json, metadata.json)
     └── assets/
-        ├── js/                 # Hydra engine, Web Workers, Draco/Basis decoders
+        ├── js/                 # Bundled runtime, Web Workers, Draco/Basis decoders
         ├── shaders/compiled.vs # 348 GLSL vertex & fragment shader chunks
         ├── data/uil.*.json     # Scene camera, tween & layout parameters
         ├── fonts/              # Web fonts + MSDF .json/.png atlases
